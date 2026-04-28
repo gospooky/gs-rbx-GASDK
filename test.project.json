@@ -1,0 +1,21 @@
+{
+  "name": "Analytics",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "$className": "ReplicatedStorage",
+      "DevPackages": {
+        "$path": "DevPackages"
+      },
+      "GASDK": {
+        "$path": "src/gameanalytics-sdk"
+      }
+    },
+    "ServerScriptService": {
+      "$className": "ServerScriptService",
+      "$properties": {
+        "LoadStringEnabled": true
+      }
+    }
+  }
+}
