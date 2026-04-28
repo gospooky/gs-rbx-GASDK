@@ -1,11 +1,19 @@
 [package]
-name = "gospooky/ga"
-description = "Official Roblox SDK for GameAnalytics. GameAnalytics is a free analytics platform that helps game developers understand their players' behaviour by delivering relevant insights."
-version = "2.2.6"
+name = "gospooky/ga-sdk"
+description = "The SDK for GameAnalytics"
+version = "1.0.0"
 license = "MIT"
-authors = ["GameAnalytics <sdk@gameanalytics.com>", "GoSpooky <noreply@gospooky.com>"]
+authors = ["GoSpooky <noreply@gospooky.com>"]
 realm = "shared"
 registry = "https://github.com/gospooky/wally-index"
-exclude = ["ExampleProject"]
+repository = "https://github.com/gospooky/gs-rbx-GASDK"
+
+[place]
+shared-packages = "game.ReplicatedStorage.Packages"
 
 [dependencies]
+
+[dev-dependencies]
+Jest = "jsdotlua/jest@3.10.0"
+JestBenchmark = "jsdotlua/jest-benchmark@3.10.0"
+JestGlobals = "jsdotlua/jest-globals@3.10.0"
