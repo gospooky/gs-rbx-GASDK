@@ -1,3 +1,6 @@
+--# selene: allow(unused_variable)
+--# selene: allow(shadowing)
+
 --[=[------------------------------------------------------------------------------------------------------------------------
 -- HashLib by Egor Skriptunoff, boatbomber, and howmanysmall
 
@@ -1265,9 +1268,9 @@ local function keccak(block_size_in_bytes, digest_size_in_bytes, is_SHAKE, messa
 					if bytes_needed <= last_part_size then
 						last_part_size = last_part_size - bytes_needed
 						local part_size_in_nibbles = bytes_needed * 2
-						local result = string.sub(last_part, 1, part_size_in_nibbles)
+						local stringResult = string.sub(last_part, 1, part_size_in_nibbles)
 						last_part = string.sub(last_part, part_size_in_nibbles + 1)
-						return result
+						return stringResult
 					end
 
 					local parts_qty = 0
@@ -1338,7 +1341,7 @@ local base64_symbols = {
 }
 
 local symbol_index = 0
-for j, pair in ipairs({ "AZ", "az", "09" }) do
+for _, pair in ipairs({ "AZ", "az", "09" }) do
 	for ascii = string.byte(pair), string.byte(pair, 2) do
 		local ch = string.char(ascii)
 		base64_symbols[ch] = symbol_index
